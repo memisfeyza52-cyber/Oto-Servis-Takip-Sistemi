@@ -1,1 +1,0 @@
-# Oto Servis Takip Sistemi
